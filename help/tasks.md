@@ -19,15 +19,15 @@ level_v2:
 topic_v2:
   - id: b5520579-b31f-4df7-9281-f0d9f91e2edc
     internal-label: Customer engagement
-source-git-commit: adcfe279f38ca319589612820351c48af750bad9
+source-git-commit: f8c7c9fa4c2f55360bf4521a3dc6b901af985ac0
 workflow-type: tm+mt
-source-wordcount: '1172'
+source-wordcount: '1225'
 ht-degree: 0%
 ---
 
 # 工作
 
-使用&#x200B;**[!UICONTROL 任務]**&#x200B;完成輸出工作流程產生的動作。 選取工作、執行動作、將工作標示為完成，然後繼續下一個工作而不離開頁面。
+使用&#x200B;**[!UICONTROL 任務]**&#x200B;完成輸出工作流程產生的動作。 Select任務、執行動作、將任務標示為完成，然後在不離開頁面的情況下繼續下一個任務。
 
 在左側導覽列中，移至&#x200B;**[!UICONTROL 活動]** > **[!UICONTROL 任務]**。
 
@@ -75,6 +75,8 @@ ht-degree: 0%
 
 * **[!UICONTROL 標示完成]** — 在您進行通話、傳送InMail或檢閱電子郵件之後使用此動作。 佇列前進到下一個任務。
 * **[!UICONTROL 跳過]** — 當您無法完成步驟，但想要將潛在客戶保留在輸出工作流程中時，請使用此動作。 潛在客戶前進到下一個步調步驟。
+
+當[活動同步](integrations.md#configure-activity-sync-outbound-mapping)開啟時，標示電話或LinkedInMail工作完成會自動在[!DNL Marketo Engage]中的相符人員上記錄&#x200B;**[!UICONTROL 銷售電話]**&#x200B;或&#x200B;**[!UICONTROL 銷售LinkedIn活動]**&#x200B;活動。 活動包括「出站工作流程」名稱、代表及電話備註或InMail內容。 您不需要分別記錄活動。
 
 如果電話和LinkedInMail工作保持開啟狀態超過設定的臨界值，則可以自動略過這些工作。 自動略過會隨著節奏前進潛在客戶，不會影響排程的電子郵件接觸點。
 

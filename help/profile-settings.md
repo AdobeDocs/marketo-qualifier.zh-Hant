@@ -19,10 +19,10 @@ level_v2:
 topic_v2:
   - id: beb7a3c1-66ab-4786-b879-7621375b3c40
     internal-label: Email marketing
-source-git-commit: ab54d20ccc80d88c3592d89c9f43feeb062ed82c
+source-git-commit: f8c7c9fa4c2f55360bf4521a3dc6b901af985ac0
 workflow-type: tm+mt
-source-wordcount: '396'
-ht-degree: 3%
+source-wordcount: '451'
+ht-degree: 2%
 ---
 
 # 輪廓設定
@@ -35,9 +35,8 @@ ht-degree: 3%
 
 在&#x200B;**[!UICONTROL 電子郵件設定]**&#x200B;索引標籤中，設定您的電子郵件連線。
 
-* **[!UICONTROL 電子郵件連線]** — 選取Microsoft Outlook或Google並依照登入程式進行。 如需您核准的存取許可權和系統管理員核准路徑，請參閱[連線Outlook](integrations.md#connect-outlook) （如果需要）。
-* **[!UICONTROL 電子郵件簽章]** — 新增或更新產生之電子郵件中所使用的簽章。 加入您的[會議預訂](outbound-workflows.md#meeting-booking)連結，讓潛在客戶可以排程與您共度的時間。
-* **[!UICONTROL 會議預約連結]** — 在您的電子郵件中傳送會議邀請。 取得會議URL。
+* **[!UICONTROL 電子郵件連線]** — Select Microsoft Outlook或Google，並依照登入程式進行。 如需您核准的存取許可權和系統管理員核准路徑，請參閱[連線Outlook](integrations.md#connect-outlook) （如果需要）。
+* **[!UICONTROL 電子郵件簽章]** — 新增或更新產生之電子郵件中所使用的簽章。
 
 ### 電子郵件草擬內容
 
@@ -59,11 +58,15 @@ ht-degree: 3%
 
 ## 行事曆設定
 
-在&#x200B;**[!UICONTROL 行事曆組態]**&#x200B;索引標籤上，設定您的時區與可用性。
+連線行事曆會在[!DNL Adobe Marketo Qualifier]中設定您的個人預約頁面和預約連結。 潛在客戶會在他們自己的時區看到您的開放時間。 Marketo Qualifier會將預訂連結新增至您的外聯電子郵件，因此您不需要建立或貼上排程URL。
 
-* **[!UICONTROL 行事曆連線]** — 選取&#x200B;**[!UICONTROL 連線]**&#x200B;並遵循Microsoft登入程式。
-* **[!UICONTROL 會議確認電子郵件]** — 定義潛在客戶在預約會議後所收到之確認電子郵件的主旨與內文。
+在&#x200B;**[!UICONTROL 行事曆組態]**&#x200B;標籤上，連線行事曆並設定會議偏好設定。
+
+* **[!UICONTROL 行事曆連線]**—Select **[!UICONTROL 連線至Outlook]**&#x200B;或&#x200B;**[!UICONTROL 連線至Google]**&#x200B;並依照登入程式進行。
+* **[!UICONTROL 會議確認電子郵件]** — 定義潛在客戶在預約會議後所收到之確認電子郵件的主旨與內文。 若要將Teams連結新增至會議，請選取&#x200B;**[!UICONTROL 包含Microsoft Teams會議連結]**。
 * **[!UICONTROL 偏好設定]** — 設定預設會議長度和會議之間的緩衝區。
+
+開啟時間遵循您的[行事曆可用性](#calendar-availability)設定。 如需潛在客戶預訂體驗及預訂的記錄方式，請參閱[會議預訂](outbound-workflows.md#meeting-booking)。
 
 如果您中斷行事曆的連線：
 
@@ -75,8 +78,8 @@ ht-degree: 3%
 
 您在Adobe Marketo Qualifier中的行事曆可用性是根據兩個輸入：
 
-* 您連線的工作行事曆，例如Outlook或Gmail
-* **[!UICONTROL 行事曆組態]**&#x200B;中的可用性與時距規則
+* 您連線的Outlook或Google行事曆
+* **[!UICONTROL 行事曆可用性]**&#x200B;中的可用性與時間槽規則
 
 Marketo Qualifier會從連線的行事曆讀取空閒/忙碌狀態，而非事件詳細資訊。 系統會將此狀態與您的規則結合，決定潛在客戶可以預約的時段。
 

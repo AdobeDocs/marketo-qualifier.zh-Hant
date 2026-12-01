@@ -9,15 +9,22 @@ product_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: adcfe279f38ca319589612820351c48af750bad9
+source-git-commit: f8c7c9fa4c2f55360bf4521a3dc6b901af985ac0
 workflow-type: tm+mt
-source-wordcount: '821'
-ht-degree: 10%
+source-wordcount: '1069'
+ht-degree: 9%
 ---
 # [!DNL Adobe Marketo Qualifier] 發行說明
 
 ## 2026年11月發行版本
 
+* 在潛在客戶清單中顯示每個潛在客戶連結連絡人的詳細資訊、依連絡人和帳戶欄位篩選潛在客戶，並使用連絡人和帳戶權杖個人化潛在客戶的電子郵件。 [了解更多](prospects.md#show-contact-details-in-the-leads-list)。
+* 當您將Select潛在客戶新增至傳出工作流程或核准其電子郵件時，會大量新增這些潛在客戶。 使用Shift +按一下滑鼠左鍵可在新增潛在客戶時選取範圍。 [了解更多](outbound-workflows.md#step-5-add-prospects-and-start-email-generation)。
+* 已預訂的會議、LinkedIn InMails和來自傳出工作流程的電話通話現在會顯示為[!DNL Marketo Engage]中的活動，因此行銷人員可以在智慧清單、觸發器和報告中使用它們。 [了解更多](integrations.md#configure-activity-sync-outbound-mapping)。
+* 使用您自己的CRM帳戶欄位（包括自訂欄位和您組織的挑選清單值，例如「產業」）說明智慧型受眾(Beta)帳戶。 [了解更多](smart-audience.md#describe-and-preview-accounts)。
+* 在「傳出效能」的「電子郵件」索引標籤中搜尋團隊成員，以快速找到代表的電子郵件結果。 [了解更多](performance.md#emails-tab)。
+* 潛在客戶現在會在[!DNL Adobe Marketo Qualifier]中在您自己的預約頁面上預約會議，且您的Outlook或Google行事曆的開啟時間會顯示在他們的時區中。 您的預約連結會新增至您的外聯電子郵件中，每個預約都經過計算，包括來自轉寄電子郵件的預訂，而且預約的會議會列在一個位置。 [了解更多](outbound-workflows.md#meeting-booking)。
+* 連結至其他記錄的CRM欄位，例如「擁有者」、「建立者」、「促銷活動」和「父帳戶」，現在會在潛在客戶清單、潛在客戶頁面及電子郵件個人化中顯示記錄名稱。 管理員可以將連結欄位和數字欄位設為可篩選欄位，這樣代表就可以依名稱篩選潛在客戶、依帳戶的連結記錄篩選聯絡人，以及依數字（例如「否」）篩選。 員工的。 [了解更多](prospects.md#filter-and-find-prospects)。
 * 將&#x200B;**[!UICONTROL 傳送至Marketo Qualifier]**&#x200B;流程步驟新增至任何觸發程式或批次Smart Campaign，將銷售機會從[!DNL Marketo Engage]傳送至[!DNL Marketo Qualifier]，且沒有要設定的webhook或API認證。 系統會建議符合「傳出工作流程」的潛在客戶給其擁有者複查。 [了解更多](marketing-highlights-setup.md)。
 * 以淺顯的語言描述您想要聯絡的人，並將其轉換為CRM銷售機會和聯絡人篩選器，在傳出工作流程定位中使用每個銷售機會和聯絡人篩選器，並在儲存之前預覽相符的潛在客戶。 [了解更多](outbound-workflows.md#step-2-configure-targeting-filters)。
 * 在文字欄位（例如「職稱」和「電子郵件」）中一次篩選多個值的潛在客戶，每個篩選器最多可有五個值。 [了解更多](prospects.md#filter-and-find-prospects)。

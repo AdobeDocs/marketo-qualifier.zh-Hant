@@ -22,9 +22,9 @@ level_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: fcdc5d36cbb1500cf984e1439291aa8dbf17b72b
+source-git-commit: f8c7c9fa4c2f55360bf4521a3dc6b901af985ac0
 workflow-type: tm+mt
-source-wordcount: '404'
+source-wordcount: '477'
 ht-degree: 0%
 ---
 
@@ -39,7 +39,7 @@ ht-degree: 0%
 這些控制項會套用至兩個檢視和所有標籤：
 
 * **[!UICONTROL 篩選器]**：若要依團隊成員和行銷活動縮小儀表板的範圍，請選取&#x200B;**[!UICONTROL 篩選器]**。
-* **[!UICONTROL 時段]**：選取7、15、30、60、90、180或365天的報表時段。
+* **[!UICONTROL 時段]**： Select的報告期間為7、15、30、60、90、180或365天。
 
 ## 組織績效
 
@@ -60,7 +60,7 @@ ht-degree: 0%
 
 * **圖磚**：開啟率和點按率，預設為顯示，以便比較不同數量行銷活動的績效。 若要檢視已傳送、已開啟、已點按及已回覆的原始電子郵件計數，請選取切換按鈕。
 * **每週電子郵件趨勢圖**：每週的電子郵件活動。
-* 每位代表的電子郵件效能表格。
+* 每位代表的電子郵件效能表格。 搜尋專案團隊成員的表格以尋找其電子郵件結果，而不需捲動完整清單。
 
 Marketo Qualifier會為「不在辦公室」回覆和退信指派個別的狀態，以便您將其與潛在客戶參與區分開來。
 
@@ -80,7 +80,11 @@ Marketo Qualifier會為「不在辦公室」回覆和退信指派個別的狀態
 * **行銷活動量度趨勢圖**：所選時段內的行銷活動KPI。
 * **[!UICONTROL 行銷活動]**&#x200B;表格：每個行銷活動的電子郵件、會議、通話和LinkedIn訊息活動。 若要檢視行銷活動的代表層級詳細資訊，請展開其列。
 
-請參閱[會議預訂](outbound-workflows.md#meeting-booking)，瞭解預訂的產生方式。
+## 已預訂的會議
+
+**[!UICONTROL 預訂的會議]**&#x200B;計入代表個人預訂頁面上的預訂，包括透過轉寄連結進行的預訂。 每個預訂都會連結至出站工作流程及其背後的代表。 如果潛在客戶透過連結轉寄代表的電子郵件和同事書籍，則會計算該代表的預訂。
+
+請參閱[會議預訂](outbound-workflows.md#meeting-booking)的預訂體驗和已預訂會議的清單。
 
 >[!MORELIKETHIS]
 >

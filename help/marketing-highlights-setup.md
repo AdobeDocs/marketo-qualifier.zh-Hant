@@ -21,9 +21,9 @@ level_v2:
 topic_v2:
   - id: df401a2a-327d-468c-a5e4-b7b7ccd071a0
     internal-label: Data integration
-source-git-commit: adcfe279f38ca319589612820351c48af750bad9
+source-git-commit: 2185b47c53a2382dc2e6baa8bf62bb3118c4410a
 workflow-type: tm+mt
-source-wordcount: '1011'
+source-wordcount: '1010'
 ht-degree: 1%
 ---
 
@@ -33,10 +33,10 @@ ht-degree: 1%
 
 流程步驟適用於兩種型別的Smart Campaign：
 
-* **觸發行銷活動**&#x200B;在發生時傳送參與，例如電子郵件開啟和點按、連結點按、表單填寫和網頁造訪。
+* **觸發行銷活動**&#x200B;在發生時傳送參與，例如電子郵件開啟、連結點選、表單填寫或網頁瀏覽。
 * **批次行銷活動**&#x200B;在每次行銷活動執行時傳送合格銷售機會。
 
-當銷售機會符合輸出工作流程的目標定位條件時，Marketo Qualifier會在您連線的CRM中將該銷售機會建議給其擁有者。 在註冊和外聯之前，擁有該產品的代表會稽核並核准銷售機會。 銷售機會不會自動註冊。
+當銷售機會符合輸出工作流程的目標定位條件時，Marketo Qualifier會在您連線的CRM中將該銷售機會建議給其擁有者。 指定的代表在註冊和外聯之前審查並核准銷售機會。 銷售機會不會自動註冊。
 
 行銷重點適用於所有生產區域：北美、歐洲、中東和非洲及澳洲。
 
@@ -45,11 +45,11 @@ ht-degree: 1%
 在新增流程步驟之前，請先確認下列必要條件：
 
 * Marketo管理員已在&#x200B;**[!UICONTROL 管理員]**&#x200B;中為您的Marketo Engage執行個體開啟&#x200B;**[!UICONTROL 傳送至Marketo Qualifier]**。
-* Marketo Qualifier已[連線至Salesforce或Microsoft Dynamics 365](getting-started.md#connect-your-crm)，因此每個潛在客戶都可以與其CRM擁有者相符。
+* Marketo Qualifier已[連線至Salesforce或Microsoft Dynamics 365](getting-started.md#connect-your-crm)，因此每個潛在客戶都可以與CRM擁有者相符。
 
 >[!IMPORTANT]
 >
->**[!UICONTROL 傳送至Marketo Qualifier]**&#x200B;流程步驟不需要webhook、端點URL或API認證。 您不需要存取Adobe Developer Console即可使用。 如果無法使用流程步驟，請聯絡您的Marketo管理員。
+>**[!UICONTROL 傳送至Marketo Qualifier]**&#x200B;流程步驟不需要webhook、端點URL或API認證。 您不需要Adobe Developer Console的存取權即可使用。 如果無法使用流程步驟，請聯絡您的Marketo管理員。
 
 ## 使用Smart Campaign傳送銷售機會 {#send-leads-with-a-smart-campaign}
 
@@ -65,9 +65,9 @@ ht-degree: 1%
 1. 啟動觸發促銷活動，或執行或排程批次促銷活動。
 1. 在Marketo Qualifier中，開啟&#x200B;**[!UICONTROL 潛在客戶]** > **[!UICONTROL 行銷重點]**&#x200B;以檢閱銷售機會及其活動。
 
-   此活動顯示潛在客戶如何到達，例如&#x200B;**[!UICONTROL 從批次行銷活動]**&#x200B;新增。
+   此活動顯示潛在客戶如何到達；例如，**[!UICONTROL 從批次行銷活動新增]**。
 
-只建議將符合輸出工作流程鎖定目標條件的潛在客戶提供給其CRM所有者。 若要檢閱建議，請開啟&#x200B;**[!UICONTROL 工作]** > **[!UICONTROL 代理程式建議]**。 請參閱[從行銷重點取得建議](outbound-workflows.md#automatically-enroll-prospects-from-marketing-highlights)和[代理程式建議](tasks.md#agent-suggestions)。
+僅會向CRM擁有者建議符合輸出工作流程鎖定目標條件的銷售機會。 若要檢閱建議，請開啟&#x200B;**[!UICONTROL 工作]** > **[!UICONTROL 代理程式建議]**。 請參閱[從行銷重點取得建議](outbound-workflows.md#automatically-enroll-prospects-from-marketing-highlights)和[代理程式建議](tasks.md#agent-suggestions)。
 
 ## 現有webhook設定 {#existing-webhook-setups}
 
@@ -84,16 +84,16 @@ ht-degree: 1%
 若要建立證明資料：
 
 1. 移至[Adobe Developer Console](https://developer.adobe.com/console/)並使用您的Adobe ID登入。
-1. 選取&#x200B;**[!UICONTROL 建立新專案]**，或開啟現有的專案。
+1. Select **[!UICONTROL 建立新專案]**，或開啟現有的專案。
 1. 若要重新命名專案，請選取&#x200B;**[!UICONTROL 編輯專案]**，輸入可識別的名稱，例如`Marketo Qualifier Marketing Highlights`，然後選取&#x200B;**[!UICONTROL 儲存]**。
-1. 選取「**[!UICONTROL 新增API]**」、選取「**[!UICONTROL Experience Platform API]**」，然後選取「**[!UICONTROL 下一步]**」。
+1. Select **[!UICONTROL 新增API]**，選取&#x200B;**[!UICONTROL Experience Platform API]**，然後選取&#x200B;**[!UICONTROL 下一步]**。
 1. 選擇&#x200B;**[!UICONTROL OAuth伺服器對伺服器]**&#x200B;做為驗證型別，然後選取&#x200B;**[!UICONTROL 下一步]**。
 
-   **[!UICONTROL OAuth伺服器對伺服器]**&#x200B;可讓[!DNL Marketo]直接從伺服器呼叫Marketo Qualifier API，而不需要人員登入。
+   **[!UICONTROL OAuth伺服器對伺服器]**&#x200B;允許[!DNL Marketo]直接從伺服器呼叫Marketo Qualifier API，不需要人員登入。
 
 1. 輸入45個字元或更少的認證名稱，例如`Marketo Qualifier Marketing Highlights Creds`。
 1. 若要關聯產品設定檔，請選取該設定檔，然後選取[儲存]設定的API **。**
-1. 在&#x200B;**[!UICONTROL 連線的認證]**&#x200B;底下，開啟&#x200B;**[!UICONTROL OAuth伺服器對伺服器]**&#x200B;認證。 選取&#x200B;**[!UICONTROL 擷取使用者端密碼]**，然後複製&#x200B;**[!UICONTROL 使用者端識別碼]**&#x200B;和&#x200B;**[!UICONTROL 使用者端密碼]**。 您在[Part C](#part-c-configure-the-marketo-webhook)中使用這些值。
+1. 在&#x200B;**[!UICONTROL 連線的認證]**&#x200B;底下，開啟&#x200B;**[!UICONTROL OAuth伺服器對伺服器]**&#x200B;認證。 Select **[!UICONTROL 擷取使用者端密碼]**，然後複製&#x200B;**[!UICONTROL 使用者端識別碼]**&#x200B;和&#x200B;**[!UICONTROL 使用者端密碼]**。 您在[Part C](#part-c-configure-the-marketo-webhook)中使用這些值。
 
 >[!WARNING]
 >
@@ -122,7 +122,7 @@ ht-degree: 1%
 若要建立webhook：
 
 1. 在[!DNL Marketo]中，選取&#x200B;**[!UICONTROL 管理員]** > **[!UICONTROL Webhooks]**。
-1. 選取&#x200B;**[!UICONTROL 新Webhook]**。
+1. Select **[!UICONTROL 新Webhook]**。
 1. 將&#x200B;**[!UICONTROL URL]**&#x200B;設定為[B](#part-b-gather-your-endpoint-and-identifiers)部分之您地區的端點URL。
 1. 將&#x200B;**[!UICONTROL 要求型別]**&#x200B;設定為`POST`。
 1. 將&#x200B;**[!UICONTROL 要求權杖編碼]**&#x200B;設定為`JSON`。 此為必要設定。
@@ -190,7 +190,7 @@ ht-degree: 1%
    }
    ```
 
-1. 選取&#x200B;**[!UICONTROL Webhook動作]** > **[!UICONTROL 設定自訂標頭]**，然後使用[部分A](#part-a-create-api-credentials)和[部分B](#part-b-gather-your-endpoint-and-identifiers)的值新增下列標頭：
+1. Select **[!UICONTROL Webhook動作]** > **[!UICONTROL 設定自訂標頭]**，然後使用[部分A](#part-a-create-api-credentials)和[部分B](#part-b-gather-your-endpoint-and-identifiers)的值新增下列標頭：
 
    | 標頭 | 值 |
    | --- | --- |
