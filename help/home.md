@@ -21,9 +21,9 @@ level_v2:
 topic_v2:
   - id: bbbea26f-9621-49eb-9ab8-e06fb3bbce8c
     internal-label: Artificial intelligence
-source-git-commit: df256cf271296b82fab2ed10725a0d6bd165e05b
+source-git-commit: f8c7c9fa4c2f55360bf4521a3dc6b901af985ac0
 workflow-type: tm+mt
-source-wordcount: '553'
+source-wordcount: '555'
 ht-degree: 17%
 ---
 
@@ -39,12 +39,12 @@ ht-degree: 17%
 * **使用純文字描述帳戶、新增CRM資料和成長訊號，以及檢閱傳出工作流程的已評分潛在客戶，以建立具有[智慧對象(Beta)](smart-audience.md)**&#x200B;的目標清單。
 * **建立目標導向的傳出工作流程**，其中AI會為每個潛在客戶建議步調並草擬個人化電子郵件。
 * **在一個佇列中處理外展工作**，處理電話、LinkedIn InMails和電子郵件評論。
-* **連線行事曆並將個人預約連結插入您的步調，以自動預約會議**。
+* **連線行事曆以自動預約會議**。 您的個人預訂連結會新增到您的外聯電子郵件中。
 * **在知識中心建立行動手冊，以您自己的資料通知AI外展人員**。
 * **使用AI Chat （使用您的CRM、參與和知識中心資料）以自然語言提出問題**。
 * 使用電子郵件和會議預約報告&#x200B;**追蹤外聯績效**。
 
->[!VIDEO](https://video.tv.adobe.com/v/3505358?captions=chi_hant)
+>[!VIDEO](https://video.tv.adobe.com/v/3505339)
 
 ## 使用首頁
 
@@ -56,7 +56,7 @@ ht-degree: 17%
 
 ::::landing-cards-container
 :::card
-![圖示](https://cdn.experienceleague.adobe.com/icons/circle-play.svg?lang=zh-Hant)
+![圖示](https://cdn.experienceleague.adobe.com/icons/circle-play.svg)
 
 開始使用
 
@@ -66,7 +66,7 @@ ht-degree: 17%
 :::
 
 :::card
-![圖示](https://cdn.experienceleague.adobe.com/icons/list-check.svg?lang=zh-Hant)
+![圖示](https://cdn.experienceleague.adobe.com/icons/list-check.svg)
 
 潛在客戶
 
@@ -76,7 +76,7 @@ ht-degree: 17%
 :::
 
 :::card
-![圖示](https://cdn.experienceleague.adobe.com/icons/list-check.svg?lang=zh-Hant)
+![圖示](https://cdn.experienceleague.adobe.com/icons/list-check.svg)
 
 帳戶
 
@@ -86,7 +86,7 @@ ht-degree: 17%
 :::
 
 :::card
-![圖示](https://cdn.experienceleague.adobe.com/icons/list-check.svg?lang=zh-Hant)
+![圖示](https://cdn.experienceleague.adobe.com/icons/list-check.svg)
 
 智慧型對象(Beta)
 
@@ -96,7 +96,7 @@ ht-degree: 17%
 :::
 
 :::card
-![圖示](https://cdn.experienceleague.adobe.com/icons/code-branch.svg?lang=zh-Hant)
+![圖示](https://cdn.experienceleague.adobe.com/icons/code-branch.svg)
 
 傳出工作流程
 
@@ -106,7 +106,7 @@ ht-degree: 17%
 :::
 
 :::card
-![圖示](https://cdn.experienceleague.adobe.com/icons/list-check.svg?lang=zh-Hant)
+![圖示](https://cdn.experienceleague.adobe.com/icons/list-check.svg)
 
 工作
 
@@ -116,7 +116,7 @@ ht-degree: 17%
 :::
 
 :::card
-![圖示](https://cdn.experienceleague.adobe.com/icons/list-check.svg?lang=zh-Hant)
+![圖示](https://cdn.experienceleague.adobe.com/icons/list-check.svg)
 
 績效
 
@@ -126,7 +126,7 @@ ht-degree: 17%
 :::
 
 :::card
-![圖示](https://cdn.experienceleague.adobe.com/icons/list-check.svg?lang=zh-Hant)
+![圖示](https://cdn.experienceleague.adobe.com/icons/list-check.svg)
 
 知識中心
 
@@ -136,7 +136,7 @@ ht-degree: 17%
 :::
 
 :::card
-![圖示](https://cdn.experienceleague.adobe.com/icons/circle-play.svg?lang=zh-Hant)
+![圖示](https://cdn.experienceleague.adobe.com/icons/circle-play.svg)
 
 整合
 
@@ -146,7 +146,7 @@ ht-degree: 17%
 :::
 
 :::card
-![圖示](https://cdn.experienceleague.adobe.com/icons/list-check.svg?lang=zh-Hant)
+![圖示](https://cdn.experienceleague.adobe.com/icons/list-check.svg)
 
 CRM外掛程式設定
 
@@ -156,7 +156,7 @@ CRM外掛程式設定
 :::
 
 :::card
-![圖示](https://cdn.experienceleague.adobe.com/icons/list-check.svg?lang=zh-Hant)
+![圖示](https://cdn.experienceleague.adobe.com/icons/list-check.svg)
 
 輪廓設定
 
@@ -166,7 +166,7 @@ CRM外掛程式設定
 :::
 
 :::card
-![圖示](https://cdn.experienceleague.adobe.com/icons/circle-play.svg?lang=zh-Hant)
+![圖示](https://cdn.experienceleague.adobe.com/icons/circle-play.svg)
 
 AI聊天
 

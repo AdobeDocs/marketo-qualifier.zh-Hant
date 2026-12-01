@@ -25,9 +25,9 @@ level_v2:
 topic_v2:
   - id: df401a2a-327d-468c-a5e4-b7b7ccd071a0
     internal-label: Data integration
-source-git-commit: adcfe279f38ca319589612820351c48af750bad9
+source-git-commit: f8c7c9fa4c2f55360bf4521a3dc6b901af985ac0
 workflow-type: tm+mt
-source-wordcount: '1517'
+source-wordcount: '1770'
 ht-degree: 0%
 ---
 
@@ -47,7 +47,7 @@ ht-degree: 0%
 
 每個代表都會連線自己的Outlook帳戶：
 
-1. 選取&#x200B;**[!UICONTROL 連線Outlook]**。
+1. Select **[!UICONTROL 連線Outlook]**。
 1. 使用您的Microsoft帳戶登入。
 1. 檢閱並核准要求的存取權。
 
@@ -84,7 +84,7 @@ Marketo Qualifier只會讀取其傳送的電子郵件回覆，而不會讀取收
 
 ## 管理CRM連線
 
-選取&#x200B;**[!UICONTROL CRM連線]**。 此頁面包含&#x200B;**[!UICONTROL Salesforce]**&#x200B;和&#x200B;**[!UICONTROL Microsoft]** (Microsoft Dynamics 365)的卡片。 每張卡片都會顯示以下其中一種狀態：
+Select **[!UICONTROL CRM連線]**。 此頁面包含&#x200B;**[!UICONTROL Salesforce]**&#x200B;和&#x200B;**[!UICONTROL Microsoft]** (Microsoft Dynamics 365)的卡片。 每張卡片都會顯示以下其中一種狀態：
 
 | 狀態 | 含義 |
 | --- | --- |
@@ -117,7 +117,7 @@ Marketo Qualifier只會讀取其傳送的電子郵件回覆，而不會讀取收
 
    >[!ENDTABS]
 
-1. 選取&#x200B;**[!UICONTROL 連線]** （編輯時選取&#x200B;**[!UICONTROL 儲存]**）。
+1. Select **[!UICONTROL Connect]** （或在編輯時&#x200B;**[!UICONTROL 儲存]**）。
 
 如果Marketo Qualifier拒絕認證，則會識別原因，例如認證無效或過期、缺少許可權或無法辨識的Dynamics租使用者。 請更正值，然後再試一次。
 
@@ -145,12 +145,12 @@ Marketo Qualifier只會讀取其傳送的電子郵件回覆，而不會讀取收
 
    ![新增節](assets/crm-add-section.png){width="800" zoomable="yes"}
 
-1. 在&#x200B;**選取區段**&#x200B;步驟中，選擇實體型別，然後選取&#x200B;**[!UICONTROL 下一步]**：
+1. 在&#x200B;**Select區段**&#x200B;步驟中，選擇實體型別，然後選取&#x200B;**[!UICONTROL 下一步]**：
 
    | 實體 | 其欄位出現的位置 |
    | --- | --- |
    | **[!UICONTROL 潛在客戶]** | 潛在客戶的&#x200B;**[!UICONTROL 人員]**&#x200B;標籤。 |
-   | **[!UICONTROL 聯絡人]** | 連絡人記錄。 |
+   | **[!UICONTROL 聯絡人]** | 連絡人記錄。 對應的連絡人欄位也可以在&#x200B;**[!UICONTROL 銷售機會]**&#x200B;清單中顯示為欄。 |
    | **[!UICONTROL 帳戶]** | **[!UICONTROL 帳戶]**&#x200B;標籤。 檢視[帳戶](accounts.md)。 |
    | **[!UICONTROL 機會]** | 帳戶的機會詳細資料。 |
 
@@ -158,19 +158,35 @@ Marketo Qualifier只會讀取其傳送的電子郵件回覆，而不會讀取收
 1. 在&#x200B;**[!UICONTROL 新增欄位]**&#x200B;步驟中，若要匯入CRM欄位，請搜尋並選取它們。 然後，若要繼續，請選取&#x200B;**[!UICONTROL 下一步]**。 每個欄位會顯示其&#x200B;**[!UICONTROL 顯示名稱]**、**[!UICONTROL 欄位名稱]**&#x200B;和&#x200B;**[!UICONTROL 資料型別]**。
 1. 針對&#x200B;**[!UICONTROL 潛在客戶]**、**[!UICONTROL 連絡人]**、**[!UICONTROL 帳戶]**&#x200B;及&#x200B;**[!UICONTROL 機會]**&#x200B;區段，針對代表在[潛在客戶](prospects.md#filter-and-find-prospects)清單或[傳出工作流程目標](outbound-workflows.md#step-2-configure-targeting-filters)中所需的每個欄位，開啟&#x200B;**[!UICONTROL 可篩選]**。
 
-   如果欄位的資料型別不支援篩選，或欄位已用於其他區段中，則無法將其設為可篩選。
+   支援的型別包括連結至其他CRM記錄的欄位，例如「擁有者」、「建立者」、「促銷活動」或「父帳戶」，以及數字欄位，例如「否」。 員工的。 如果欄位的資料型別不支援篩選，或欄位已用於其他區段中，則無法將其設為可篩選。
 
    可篩選的帳戶欄位可讓代表依照其關聯帳戶的屬性來篩選聯絡人，例如產業、地區或帳戶型別。 他們可以結合客戶、聯絡人及商機篩選器，以定義哪些聯絡人符合傳出工作流程的資格。 帳戶欄位篩選適用於Salesforce和Microsoft Dynamics 365。
+
+   **[!UICONTROL 銷售機會]**&#x200B;清單中也有可篩選的連絡人和帳戶欄位。 代表可以結合這些欄位與銷售機會篩選器，以透過其連結的聯絡人和帳戶的詳細資訊尋找銷售機會。 相同的欄位對應同時支援「銷售機會」與「聯絡人」清單。
 
    在&#x200B;**[!UICONTROL 我的機會聯絡人]**&#x200B;中，可篩選的機會欄位會顯示為單獨的欄，並帶有&#x200B;**[!UICONTROL 階段（機會）]**&#x200B;等標籤。 尾碼可區分相關連絡人欄位中的機會屬性。
 
 1. 在&#x200B;**[!UICONTROL 預覽]**&#x200B;步驟中，確認您的選取專案並選取&#x200B;**[!UICONTROL 新增]**。
 
+連結至其他CRM記錄的欄位會在潛在客戶清單、潛在客戶頁面和CRM個人化權杖的電子郵件中顯示連結記錄的名稱。
+
 若要稍後變更節，請選取節卡上的&#x200B;**[!UICONTROL 編輯]**。 若要移除節，請選取節卡上的&#x200B;**[!UICONTROL 移除]**。 若要移除個別欄位，請在欄位列中選取刪除動作。 確認每次移除。
 
 ## 設定活動同步（傳出對應） {#configure-activity-sync-outbound-mapping}
 
-Activity Sync會將Marketo Qualifier外聯活動寫入您的CRM和Marketo。 已傳送、已開啟、已點按和已回覆的電子郵件活動包含傳出工作流程名稱。 代表可以在CRM中看到活動，而行銷團隊可以在潛在客戶評分和參與時間表中使用Marketo活動。
+Activity Sync會將Marketo Qualifier外聯活動寫入您的CRM和[!DNL Marketo Engage]。 已傳送、已開啟、已點按和已回覆的電子郵件活動包含傳出工作流程名稱。 預約的會議、LinkedIn InMails以及來自傳出工作流程的電話通話，也會記錄在Marketo Engage中相符人員的&#x200B;**[!UICONTROL 活動記錄]**&#x200B;上：
+
+| 活動 | 記錄時 |
+| --- | --- |
+| **[!UICONTROL 已預約銷售會議]** | 潛在客戶透過代表的預約連結預約會議。 |
+| **[!UICONTROL 銷售LinkedIn活動]** | 代表會將LinkedIn InMail工作標籤為完成。 |
+| **[!UICONTROL 銷售電話]** | 代表將電話聯絡任務標籤為完成。 |
+
+這些銷售活動包括「出站工作流程」名稱、代表以及會議時間、InMail內容或電話備註等詳細資訊。 它們會在背景自動記錄，代表無需執行額外動作，且可在所有生產地區使用：北美、歐洲、中東和非洲及澳洲。
+
+行銷人員可以使用智慧清單觸發器和篩選器、行銷活動、評分和報表中的活動。 例如，使用&#x200B;**[!UICONTROL 已預訂的銷售會議]**&#x200B;篩選器來尋找在過去30天內從特定傳出工作流程已預訂銷售會議的人員。 會議活動也有&#x200B;**[!UICONTROL Books Sales Meeting]**&#x200B;觸發程式和&#x200B;**[!UICONTROL Not Booked Sales Meeting]**&#x200B;篩選器。
+
+若要設定活動同步：
 
 1. 在連線的CRM卡上，選取&#x200B;**[!UICONTROL 管理]**。
 1. 開啟&#x200B;**[!UICONTROL 傳出對應]**&#x200B;索引標籤。
@@ -195,7 +211,7 @@ Activity Sync會將Marketo Qualifier外聯活動寫入您的CRM和Marketo。 已
 選擇退出設定會在每封傳出電子郵件後附加取消訂閱頁尾。 標準使用者無法針對個別電子郵件將其關閉。
 
 1. 在左側導覽列中，展開&#x200B;**[!UICONTROL 管理]**&#x200B;並選取&#x200B;**[!UICONTROL 管理設定]**。
-1. 選取&#x200B;**[!UICONTROL 合規性]**&#x200B;下的&#x200B;**[!UICONTROL 電子郵件設定]**。
+1. 在&#x200B;**[!UICONTROL 合規性]**&#x200B;下的Select **[!UICONTROL 電子郵件設定]**。
 1. 開啟每封電子郵件的&#x200B;**[!UICONTROL 包含選擇退出連結]**。
 1. 在&#x200B;**[!UICONTROL 選擇退出訊息範本]**&#x200B;中輸入頁尾文字。 納入應該顯示可點按取消訂閱連結的`{opt_out_link}`權杖。
 

@@ -4,9 +4,9 @@ description: 瞭解如何使用智慧對象(Beta)建立帳戶清單、新增CRM�
 feature: Agentic AI, Sales Insights, Account Journeys
 role: User
 badgeBeta: label="Beta" type="Informative"
-source-git-commit: 633ca975d4fe58bdcc84caf633049ae1190b0f56
+source-git-commit: f8c7c9fa4c2f55360bf4521a3dc6b901af985ac0
 workflow-type: tm+mt
-source-wordcount: '1313'
+source-wordcount: '1351'
 ht-degree: 0%
 ---
 
@@ -46,6 +46,9 @@ ht-degree: 0%
 | 擁有權 | 您的帳戶或指派給具名擁有者的帳戶 |
 | 管道 | 有或沒有開啟機會的帳戶，須遵守[Salesforce限制](#current-scope-and-limits) |
 | 帳戶詳細資料 | 名稱、網站或網域，以及帳號 |
+| 您的CRM帳戶欄位 | 自訂欄位和您組織的挑選清單值，例如用於產業的值 |
+
+對於Salesforce和Microsoft Dynamics 365，帳戶說明會使用您組織自己的CRM帳戶欄位，包括自訂欄位。 使用您的組織所使用的挑選清單值，即使這些值與常見的產業名稱不同亦然。
 
 其他範例請求包括：
 
@@ -139,7 +142,7 @@ ht-degree: 0%
 檢閱銷售機會後，將您想要的銷售機會新增至現有的「出站工作流程」。
 
 1. 在&#x200B;**[!UICONTROL 銷售機會]**&#x200B;索引標籤上，篩選並選取您想要的銷售機會。 例如，選取電子郵件地址最低分數為70的銷售機會。
-1. 選取&#x200B;**[!UICONTROL 新增至外站工作流程]**。
+1. Select **[!UICONTROL 新增至傳出工作流程]**。
 1. 選擇工作流程並確認。
 1. 檢閱確認。 **[!UICONTROL 工作流程]**&#x200B;欄顯示新增潛在客戶的&#x200B;**[!UICONTROL 已指派]**。
 
@@ -152,7 +155,6 @@ ht-degree: 0%
 在Beta執行期間，請記住以下限制：
 
 * 要求每個要求一欄或一個訊號。
-* 智慧型對象使用標準CRM帳戶欄位。 不支援自訂CRM欄位。
 * 不支援依帳戶擁有的產品進行篩選。
 * 對於Salesforce，無法尋找具有開放機會的帳戶。 尋找沒有開啟商機的帳戶適用於這兩種CRM。
 * 對於Salesforce，系統沒有針對特定角色（例如銷售代表）提出僱用請求。
