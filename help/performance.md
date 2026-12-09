@@ -22,9 +22,9 @@ level_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: f8c7c9fa4c2f55360bf4521a3dc6b901af985ac0
+source-git-commit: d869dc2cd17714a4ce23c39c625cb70dbbe00036
 workflow-type: tm+mt
-source-wordcount: '477'
+source-wordcount: '633'
 ht-degree: 0%
 ---
 
@@ -32,7 +32,7 @@ ht-degree: 0%
 
 若要追蹤整個團隊的傳出活動和結果，請在左側導覽中選取&#x200B;**[!UICONTROL 傳出效能]**。 儀表板有兩個檢視： **[!UICONTROL 組織績效]**&#x200B;和&#x200B;**[!UICONTROL 行銷活動績效]**。
 
-![傳出效能](assets/outbound-performance.png){width="800" zoomable="yes"}
+![顯示篩選為目前使用者結果之[概觀]索引標籤的輸出效能登陸頁面](assets/outbound-performance-default.png){width="800" zoomable="yes"}
 
 ## 篩選和時段
 
@@ -41,6 +41,8 @@ ht-degree: 0%
 * **[!UICONTROL 篩選器]**：若要依團隊成員和行銷活動縮小儀表板的範圍，請選取&#x200B;**[!UICONTROL 篩選器]**。
 * **[!UICONTROL 時段]**： Select的報告期間為7、15、30、60、90、180或365天。
 
+**[!UICONTROL 組織績效]** > **[!UICONTROL 總覽]**&#x200B;索引標籤會在您自己的結果上開啟，並設有&#x200B;**[!UICONTROL 依團隊成員篩選]**。 此預設適用於每個使用者，包括管理員。 若要檢視整個組織的結果，請開啟團隊成員篩選器，然後選取&#x200B;**[!UICONTROL 全部清除]**。
+
 ## 組織績效
 
 **[!UICONTROL 組織績效]**&#x200B;報告整個團隊的傳出活動和結果。 它有三個標籤： **[!UICONTROL 總覽]**、**[!UICONTROL 電子郵件]**&#x200B;和&#x200B;**[!UICONTROL 任務]**。
@@ -48,6 +50,12 @@ ht-degree: 0%
 ### 概觀標籤
 
 **[!UICONTROL 總覽]**&#x200B;索引標籤會摘要輸出結果。 按一下任一方塊以顯示包含該資訊的圖表。
+
+每個圖磚和&#x200B;**[!UICONTROL 效能趨勢]**&#x200B;圖表都遵循團隊成員篩選器和選取的時段。 對於相同的篩選器和期間，**[!UICONTROL 作用中潛在客戶]**&#x200B;和&#x200B;**[!UICONTROL 已預訂的會議]**&#x200B;符合[傳出工作流程]頁面[&#128279;](outbound-workflows.md#review-the-outbound-workflows-overview)上的總覽。 預訂的會議會計算所選期間進行的預訂。
+
+若要檢視已一起預約的有效潛在客戶與會議，請選取&#x200B;**[!UICONTROL 管道]**。
+
+![選取Pipeline的概觀，顯示作用中潛在客戶、已預訂的會議和效能趨勢](assets/outbound-performance-overview-pipeline.png){width="800" zoomable="yes"}
 
 * **圖磚**：管道、電子郵件參與和手動活動，每一項都較上一個時段具有趨勢變更。
 * **效能趨勢圖**：所選時段內的傳出效能。
@@ -78,7 +86,7 @@ Marketo Qualifier會為「不在辦公室」回覆和退信指派個別的狀態
 
 * **KPI圖磚**：作用中潛在客戶、開啟率、點按率、回覆率，以及已預訂的會議。 系統會依預設顯示開啟和點按率，以便比較不同數量行銷活動的績效。 若要改為檢視原始計數，請選取切換按鈕。
 * **行銷活動量度趨勢圖**：所選時段內的行銷活動KPI。
-* **[!UICONTROL 行銷活動]**&#x200B;表格：每個行銷活動的電子郵件、會議、通話和LinkedIn訊息活動。 若要檢視行銷活動的代表層級詳細資訊，請展開其列。
+* **[!UICONTROL 行銷活動]**&#x200B;表格：每個行銷活動的電子郵件、會議、通話和LinkedIn訊息活動。 若要以遞增或遞減順序排序所有行銷活動，請選取任何欄標題。 排序涵蓋所有行銷活動，而非僅涵蓋目前檢視的行銷活動。 若要檢視行銷活動的代表層級詳細資訊，請展開其列。 當您排序時，展開的代表列會分組在其行銷活動下。
 
 ## 已預訂的會議
 

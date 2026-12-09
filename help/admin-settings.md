@@ -26,15 +26,19 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 2185b47c53a2382dc2e6baa8bf62bb3118c4410a
+source-git-commit: d869dc2cd17714a4ce23c39c625cb70dbbe00036
 workflow-type: tm+mt
-source-wordcount: '1540'
+source-wordcount: '1565'
 ht-degree: 0%
 ---
 
 # 管理設定
 
 使用&#x200B;**[!UICONTROL 管理員設定]**&#x200B;來設定CRM整合、管理知識中心，以及設定電子郵件選擇退出。
+
+若要開啟管理頁面，請在左側導覽中選取&#x200B;**[!UICONTROL 管理]** > **[!UICONTROL 管理設定]**。
+
+![顯示已連線的Salesforce CRM與欄位對應的管理員設定登陸頁面](assets/admin-settings-default.png){width="800" zoomable="yes"}
 
 [!DNL Adobe Marketo Qualifier]它會連線到Salesforce或Microsoft Dynamics 365。 此連線可讓Account Qualification Agent (AQA)以一致的方式檢視潛在客戶、帳戶、聯絡人、活動和擁有者。 Marketo Qualifier也可以將外聯活動和選擇退出狀態寫回CRM，並將外聯活動與Marketo同步。
 

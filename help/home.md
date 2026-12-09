@@ -21,10 +21,10 @@ level_v2:
 topic_v2:
   - id: bbbea26f-9621-49eb-9ab8-e06fb3bbce8c
     internal-label: Artificial intelligence
-source-git-commit: f8c7c9fa4c2f55360bf4521a3dc6b901af985ac0
+source-git-commit: d869dc2cd17714a4ce23c39c625cb70dbbe00036
 workflow-type: tm+mt
-source-wordcount: '555'
-ht-degree: 17%
+source-wordcount: '577'
+ht-degree: 16%
 ---
 
 # [!DNL Adobe Marketo Qualifier]
@@ -47,6 +47,10 @@ ht-degree: 17%
 >[!VIDEO](https://video.tv.adobe.com/v/3505358?captions=chi_hant)
 
 ## 使用首頁
+
+若要開啟您的每日起點，請在左側導覽中選取&#x200B;**[!UICONTROL 首頁]**。
+
+![含有AI聊天、即將執行的工作和代理程式建議的首頁](assets/home-default.png){width="800" zoomable="yes"}
 
 首頁是您日常工作的起點。 第一次指南和入門提示可協助您開啟&#x200B;**[!UICONTROL AI聊天]**&#x200B;並提問。 快速連結會直接將您帶至&#x200B;**[!UICONTROL 潛在客戶]**、**[!UICONTROL 傳出工作流程]**&#x200B;和&#x200B;**[!UICONTROL 工作]**。
 
