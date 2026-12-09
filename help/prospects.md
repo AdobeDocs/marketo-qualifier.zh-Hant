@@ -26,7 +26,7 @@ level_v2:
 topic_v2:
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: 2185b47c53a2382dc2e6baa8bf62bb3118c4410a
+source-git-commit: d869dc2cd17714a4ce23c39c625cb70dbbe00036
 workflow-type: tm+mt
 source-wordcount: '1339'
 ht-degree: 0%
@@ -36,9 +36,9 @@ ht-degree: 0%
 
 若要檢視您可以存取的潛在客戶與聯絡人，請在左側導覽中選取&#x200B;**[!UICONTROL 潛在客戶]**。 使用清單來檢閱每個潛在客戶的狀態和最新活動。
 
-連結至記錄的CRM欄位（例如擁有者、建立者、促銷活動或父帳戶）會顯示連結的記錄名稱。
+![具有Leads標籤、篩選器和潛在客戶資料表的潛在客戶登陸頁面](assets/prospects-default.png){width="800" zoomable="yes"}
 
-![潛在客戶表格顯示潛在客戶管理的潛在客戶狀態和最後一個活動](./assets/prospects.png){width="800" zoomable="yes"}
+連結至記錄的CRM欄位（例如擁有者、建立者、促銷活動或父帳戶）會顯示連結的記錄名稱。
 
 * 在連線的CRM中指派給您的&#x200B;**[!UICONTROL 銷售機會]**&#x200B;銷售機會，包括每個銷售機會之連結連絡人的詳細資料（可用時）。
 * 在連線的CRM中指派給您的&#x200B;**[!UICONTROL 連絡人]**&#x200B;連絡人，包括其關聯帳戶。 聯絡詳細資料也包含擁有者姓名。 這些詳細資料適用於Salesforce和Microsoft Dynamics 365。

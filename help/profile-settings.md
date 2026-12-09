@@ -19,9 +19,9 @@ level_v2:
 topic_v2:
   - id: beb7a3c1-66ab-4786-b879-7621375b3c40
     internal-label: Email marketing
-source-git-commit: f8c7c9fa4c2f55360bf4521a3dc6b901af985ac0
+source-git-commit: d869dc2cd17714a4ce23c39c625cb70dbbe00036
 workflow-type: tm+mt
-source-wordcount: '451'
+source-wordcount: '459'
 ht-degree: 2%
 ---
 
@@ -29,7 +29,7 @@ ht-degree: 2%
 
 在左側導覽列中，展開&#x200B;**[!UICONTROL 設定]**&#x200B;並選取&#x200B;**[!UICONTROL 設定檔設定]**。 使用這些設定來管理您的個人詳細資料、電子郵件連線、行事曆和聊天可用性。
 
-![設定檔設定](assets/profile-email-config.png)
+![包含電子郵件連線和簽名設定的設定檔設定登陸頁面](assets/profile-settings-default.png){width="800" zoomable="yes"}
 
 ## 電子郵件設定
 
@@ -44,7 +44,7 @@ ht-degree: 2%
 
 使用&#x200B;**[!UICONTROL 電子郵件起草內容]**&#x200B;來設定電子郵件語調、結構和樣式，讓電子郵件保持一致。
 
-在&#x200B;**[!UICONTROL 電子郵件起草內容]**&#x200B;區域以純文字標籤撰寫內容。
+在&#x200B;**[!UICONTROL 電子郵件起草內容]**區域以純文字標籤撰寫內容。
 使用它來定義：
 
 * 音調和聲音

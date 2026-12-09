@@ -18,15 +18,17 @@ level_v2:
 topic_v2:
   - id: beb7a3c1-66ab-4786-b879-7621375b3c40
     internal-label: Email marketing
-source-git-commit: fcdc5d36cbb1500cf984e1439291aa8dbf17b72b
+source-git-commit: 9c0db01be086cb6f48022f8b689db8bf2fc1cb41
 workflow-type: tm+mt
-source-wordcount: '330'
+source-wordcount: '342'
 ht-degree: 0%
 ---
 
 # 電子郵件寄件匣
 
 使用&#x200B;**[!UICONTROL 電子郵件寄件匣]**&#x200B;檢閱寄出工作流程所傳送的電子郵件及任何回覆。 您可以確認所傳送的內容、在內容中讀取回覆，以及開啟傳送訊息的「傳出工作流程」。
+
+若要開啟寄件匣，請在左側導覽中選取&#x200B;**[!UICONTROL 活動]** > **[!UICONTROL 電子郵件寄件匣]**。
 
 頁面有兩個面板：左側是電子郵件清單，右側是閱讀檢視。 拖曳分隔線以調整清單大小。
 

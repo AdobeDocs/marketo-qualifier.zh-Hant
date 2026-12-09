@@ -19,9 +19,9 @@ level_v2:
 topic_v2:
   - id: b5520579-b31f-4df7-9281-f0d9f91e2edc
     internal-label: Customer engagement
-source-git-commit: f8c7c9fa4c2f55360bf4521a3dc6b901af985ac0
+source-git-commit: d869dc2cd17714a4ce23c39c625cb70dbbe00036
 workflow-type: tm+mt
-source-wordcount: '1225'
+source-wordcount: '1236'
 ht-degree: 0%
 ---
 
@@ -31,7 +31,7 @@ ht-degree: 0%
 
 在左側導覽列中，移至&#x200B;**[!UICONTROL 活動]** > **[!UICONTROL 任務]**。
 
-![任務面板](assets/tasks.png)
+![具有手動任務佇列和所選電子郵件稽核任務的任務登陸頁面](assets/tasks-default.png){width="800" zoomable="yes"}
 
 ## 任務檢視
 

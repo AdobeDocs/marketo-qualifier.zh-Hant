@@ -9,12 +9,19 @@ product_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: f8c7c9fa4c2f55360bf4521a3dc6b901af985ac0
+source-git-commit: 1b13b182b776816186d45362d06076d94d69eb68
 workflow-type: tm+mt
-source-wordcount: '1069'
-ht-degree: 9%
+source-wordcount: '1185'
+ht-degree: 8%
 ---
 # [!DNL Adobe Marketo Qualifier] 發行說明
+
+## 即將發行的版本
+
+這些更新的發佈日期待定。
+
+* 在重新設計的「檢閱接觸點」頁面上檢閱草稿。 檢視哪些潛在客戶已通過所有檢查、被標籤為待稽核或無法產生，並比較五個品質檢查中的分數。 使用特定意見來修正草稿、在草稿適合寫入時略過檢閱，或為選取的潛在客戶重寫草稿。 [了解更多](outbound-workflows.md#review-and-refine-generated-emails)。
+* 「外站工作流程」和「外站效能」中的「概述」索引標籤會在您自己的結果中開啟，並顯示相同篩選器和時間週期的相同「作用中」潛在客戶和會議預約編號。 清除篩選器以檢視整個組織。 依任何欄位對「對外績效」中的「促銷活動」表格進行排序。 [了解更多](performance.md#overview-tab)。
 
 ## 2026年11月發行版本
 

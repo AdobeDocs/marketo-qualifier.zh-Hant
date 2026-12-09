@@ -4,15 +4,19 @@ description: 瞭解如何使用智慧對象(Beta)建立帳戶清單、新增CRM�
 feature: Agentic AI, Sales Insights, Account Journeys
 role: User
 badgeBeta: label="Beta" type="Informative"
-source-git-commit: f8c7c9fa4c2f55360bf4521a3dc6b901af985ac0
+source-git-commit: d869dc2cd17714a4ce23c39c625cb70dbbe00036
 workflow-type: tm+mt
-source-wordcount: '1351'
+source-wordcount: '1374'
 ht-degree: 0%
 ---
 
 # 智慧型對象(Beta)
 
 智慧型受眾(Beta)可協助您在[!DNL Adobe Marketo Qualifier]中尋找下一個要工作的帳戶和人員。 以淺白語言描述您的對象、使用CRM資料和成長訊號調整帳戶清單、尋找相關銷售機會，並將選取的銷售機會新增到傳出工作流程。
+
+若要開啟登入頁面，請在左側導覽中選取&#x200B;**[!UICONTROL 智慧對象]**。
+
+![智慧對象登陸頁面，包含範例對象和起始提示](assets/smart-audience-default.png){width="800" zoomable="yes"}
 
 在清單檢視中使用其網格、篩選器和按鈕，或使用聊天來說明您想要的內容。 兩者都在相同清單中運作：一個清單中的變更會出現在另一個清單中。 如果變更未立即顯示，請選取&#x200B;**[!UICONTROL 重新整理]**。
 
