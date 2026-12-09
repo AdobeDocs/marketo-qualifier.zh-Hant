@@ -51,7 +51,7 @@ ht-degree: 0%
 
 **[!UICONTROL 總覽]**&#x200B;索引標籤會摘要輸出結果。 按一下任一方塊以顯示包含該資訊的圖表。
 
-每個圖磚和&#x200B;**[!UICONTROL 效能趨勢]**&#x200B;圖表都遵循團隊成員篩選器和選取的時段。 對於相同的篩選器和期間，**[!UICONTROL 作用中潛在客戶]**&#x200B;和&#x200B;**[!UICONTROL 已預訂的會議]**&#x200B;符合[傳出工作流程]頁面](outbound-workflows.md#review-the-outbound-workflows-overview)上的[總覽。 預訂的會議會計算所選期間進行的預訂。
+每個圖磚和&#x200B;**[!UICONTROL 效能趨勢]**&#x200B;圖表都遵循團隊成員篩選器和選取的時段。 對於相同的篩選器和期間，**[!UICONTROL 作用中潛在客戶]**&#x200B;和&#x200B;**[!UICONTROL 已預訂的會議]**&#x200B;符合[傳出工作流程]頁面[&#128279;](outbound-workflows.md#review-the-outbound-workflows-overview)上的總覽。 預訂的會議會計算所選期間進行的預訂。
 
 若要檢視已一起預約的有效潛在客戶與會議，請選取&#x200B;**[!UICONTROL 管道]**。
 
