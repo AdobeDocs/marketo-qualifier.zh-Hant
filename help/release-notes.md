@@ -9,9 +9,9 @@ product_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 1b13b182b776816186d45362d06076d94d69eb68
+source-git-commit: 92d32a16dfd0db17d152b5c50deea23c08e0c55f
 workflow-type: tm+mt
-source-wordcount: '1185'
+source-wordcount: '1228'
 ht-degree: 8%
 ---
 # [!DNL Adobe Marketo Qualifier] 發行說明
@@ -20,6 +20,7 @@ ht-degree: 8%
 
 這些更新的發佈日期待定。
 
+* 使用固定復本、AI編寫的區段或兩者，在新編輯器中編寫接觸點電子郵件。 使用CRM和Marketo權杖及遞補文字個人化主題和正文、插入您的預訂連結，並在新增潛在客戶之前預覽潛在客戶的電子郵件。 [了解更多](outbound-workflows.md#step-3-generate-and-review-touchpoints)。
 * 在重新設計的「檢閱接觸點」頁面上檢閱草稿。 檢視哪些潛在客戶已通過所有檢查、被標籤為待稽核或無法產生，並比較五個品質檢查中的分數。 使用特定意見來修正草稿、在草稿適合寫入時略過檢閱，或為選取的潛在客戶重寫草稿。 [了解更多](outbound-workflows.md#review-and-refine-generated-emails)。
 * 「外站工作流程」和「外站效能」中的「概述」索引標籤會在您自己的結果中開啟，並顯示相同篩選器和時間週期的相同「作用中」潛在客戶和會議預約編號。 清除篩選器以檢視整個組織。 依任何欄位對「對外績效」中的「促銷活動」表格進行排序。 [了解更多](performance.md#overview-tab)。
 
