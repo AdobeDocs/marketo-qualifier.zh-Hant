@@ -19,9 +19,9 @@ level_v2:
 topic_v2:
   - id: beb7a3c1-66ab-4786-b879-7621375b3c40
     internal-label: Email marketing
-source-git-commit: d869dc2cd17714a4ce23c39c625cb70dbbe00036
+source-git-commit: 92d32a16dfd0db17d152b5c50deea23c08e0c55f
 workflow-type: tm+mt
-source-wordcount: '459'
+source-wordcount: '475'
 ht-degree: 2%
 ---
 
@@ -42,9 +42,9 @@ ht-degree: 2%
 
 ![電子郵件內容](assets/profile-email-instructions.png)
 
-使用&#x200B;**[!UICONTROL 電子郵件起草內容]**&#x200B;來設定電子郵件語調、結構和樣式，讓電子郵件保持一致。
+若要一致地設定電子郵件語調、結構和樣式，請開啟[設定檔設定]中的&#x200B;**[!UICONTROL 電子郵件指示]**&#x200B;索引標籤。 您也可以在傳出工作流程的接觸點序列上方選取&#x200B;**[!UICONTROL 自訂書寫樣式]**，即可存取設定檔設定。
 
-在&#x200B;**[!UICONTROL 電子郵件起草內容]**&#x200B;區域以純文字標籤撰寫內容。
+在&#x200B;**[!UICONTROL 電子郵件指示]**區域，以純Markdown撰寫您的內容。
 使用它來定義：
 
 * 音調和聲音
